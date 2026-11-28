@@ -48,15 +48,17 @@
       ]
     },
     "LH Sample Finder": {
-      "version": "2.89.0",
-      "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.89.0/LH-Sample-Finder-Setup-2.89.0.exe",
-      "sha256": "b7b3ab069ef406017f1dc5ad2d63326ccb5ea5b52339ed79b91276e7ef5b229e",
+      "version": "2.91.0",
+      "important": true,
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.91.0/LH-Sample-Finder-Setup-2.91.0.exe",
+      "sha256": "4d5341213f2a7cd9e278bf4a54489954b2b439c52d6865ebe3c01fb1a5778c10",
       "notes_en": [
-        "Favourites are kept once per sound: a sound you starred is lit on its other copies too."
+        "Fixed: after installing an update, the update message kept coming back.",
+        "The installer now puts an LH Sample Finder shortcut on the Desktop - open the program from it."
       ],
       "notes_he": [
-        "מועדף אחד לכל סאונד: סאונד שסימנת בכוכב מואר גם בעותקים שלו."
+        "תוקן: אחרי התקנת עדכון, הודעת העדכון המשיכה לחזור.",
+        "ההתקנה שמה עכשיו קיצור דרך של LH Sample Finder בשולחן העבודה - פתח את התוכנה ממנו."
       ]
     },
     "LH Auto Phase": {
@@ -634,17 +636,19 @@
       ]
     },
     "LH Filter": {
-      "version": "2.88.0",
-      "important": true,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.88.0/LH-Filter-Setup-2.88.0.exe",
-      "sha256": "64d1bf5cdd0bd2a3c37ad9504c0d4cdd5c98622d5b6b744de64c4ac77c89bcaa",
+      "version": "2.91.0",
+      "important": false,
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.91.0/LH-Filter-Setup-2.91.0.exe",
+      "sha256": "e907f7aca181eb21a3f2b43f63f39b82a349262e0fd444f0dd7be52e4013ea4f",
       "notes_en": [
-        "SOLO now plays only the soloed band's region - the rest of the song is silent",
-        "The solo follows the band's width and position on the graph"
+        "Up to 8 bands: 6 bells + low cut + high cut. It opens as before; double-click the graph to add a band.",
+        "The band's info card moves to the side away from the band you are working on.",
+        "Hebrew changes the words only - the layout stays exactly the same."
       ],
       "notes_he": [
-        "SOLO משמיע עכשיו רק את האזור של הבאנד – שאר השיר לא נשמע",
-        "הסולו עוקב אחרי הרוחב והמיקום של הבאנד על הגרף"
+        "עד 8 באנדים: 6 פעמונים + חיתוך נמוכים + חיתוך גבוהים. נפתח כמו קודם; דאבל-קליק על הגרף מוסיף באנד.",
+        "כרטיס המידע של הבאנד זז לצד הרחוק מהבאנד שאתה עובד עליו.",
+        "בעברית משתנות רק המילים - הסידור נשאר בדיוק אותו דבר."
       ]
     },
     "LH Chord Sections": {
