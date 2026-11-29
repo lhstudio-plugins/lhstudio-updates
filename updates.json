@@ -62,19 +62,17 @@
       ]
     },
     "LH Auto Phase": {
-      "version": "2.75.0",
+      "version": "2.92.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.75.0/LH-Auto-Phase-Setup-2.75.0.exe",
-      "sha256": "48095fb629db87b827345c5394a668e4b8ba75f8e239cc4e864f737740df6c67",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.92.0/LH-Auto-Phase-Setup-2.92.0.exe",
+      "sha256": "83497876daa379d76a0ae8e327a1aea4389f1f986ad82f21d053b66d69b61282",
       "notes_en": [
-        "The classic cream look is back, in a wide layout with the scope on top and the controls below.",
-        "One bright look only: the theme button is gone.",
-        "Switching between English and Hebrew now changes only the words; nothing moves."
+        "The WAVE / TIME zoom column and DRAG AUDIO moved to the right side of the screen.",
+        "The waveform and the note timeline now start at the left edge."
       ],
       "notes_he": [
-        "העיצוב הקלאסי בצבע קרם חזר, בפריסה רחבה: התצוגה למעלה והכפתורים למטה.",
-        "מראה בהיר אחד בלבד: כפתור ערכת הצבעים הוסר.",
-        "מעבר בין עברית לאנגלית משנה רק את המילים; שום דבר לא זז."
+        "עמודת הזום (WAVE / TIME) וגרירת האודיו עברו לצד ימין של המסך.",
+        "צורת הגל וציר התווים מתחילים עכשיו מהקצה השמאלי."
       ]
     },
     "LH Cutter": {
