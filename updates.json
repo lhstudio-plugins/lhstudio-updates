@@ -237,18 +237,6 @@
         "בקרות חדשות: MODE, STEREO LINK, LOOKAHEAD ו-OVERSAMPLING"
       ]
     },
-    "LH Gate": {
-      "version": "2.82.0",
-      "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.82.0/LH-Gate-Setup-2.82.0.exe",
-      "sha256": "48f51d8849585739f4653498cadd68fa6237ef2cb908770f810ebf14bfd12a0c",
-      "notes_en": [
-        "Removed the pop-up explanation box over the graph"
-      ],
-      "notes_he": [
-        "הוסרה חלונית ההסבר שקפצה מעל הגרף"
-      ]
-    },
     "LH Lift": {
       "version": "2.71.0",
       "important": false,
@@ -491,30 +479,20 @@
         "20 פריסטים, כולל לפסנתר ולווקאל."
       ]
     },
-    "LH Shuffle": {
-      "version": "2.65.0",
-      "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.65.0/LH-Shuffle-Setup-2.65.0.exe",
-      "sha256": "1a53ccc48eb302ad5738f883f087b6d63fa7ede256e304f93a7a4b0cab675a9f",
-      "notes_en": [
-        "Simpler step effects: x2-x4 repeats, tape stop, reverse and octave up."
-      ],
-      "notes_he": [
-        "אפקטי הצעדים פושטו: חזרות x2 עד x4, Tape Stop, היפוך ואוקטבה."
-      ]
-    },
     "LH Fusion": {
-      "version": "2.84.0",
+      "version": "2.93.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.84.0/LH-Fusion-Setup-2.84.0.exe",
-      "sha256": "f486a034fdb788d383c9d432ead26e6c210ca2f748ff05f8f935a2f41442c787",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.93.0/LH-Fusion-Setup-2.93.0.exe",
+      "sha256": "cd5c5a042861df7fde7d9b8001287293c21809f80f7a824728077d44862d3af5",
       "notes_en": [
-        "AUTOMAT: new VOICE tile - choose AUTO, MALE or FEMALE so the analysis fits the voice.",
-        "The choice stays after RESET and when loading presets."
+        "DS 1 / DS 2 now have the full LH De-Esser PRO panel and engine: THRESHOLD, RANGE, SINGLE VOCAL / ALLROUND, WIDE / SPLIT, LINK and LOOKAHEAD.",
+        "FET 76: the ALL-buttons mode is closer to the hardware; the defaults now match the original 1176 and LA-2A.",
+        "New looks: the EQP-1A knobs follow the hardware's two rows, cleaner title strips, and a new multiband panel."
       ],
       "notes_he": [
-        "AUTOMAT: אריח VOICE חדש - בוחרים AUTO, MALE או FEMALE כדי שהניתוח יתאים לקול.",
-        "הבחירה נשמרת גם אחרי RESET וגם כשטוענים פריסט."
+        "ל-DS 1 / DS 2 יש עכשיו את הפאנל והמנוע המלאים של LH De-Esser PRO: סף, טווח, שירה בודדת / כללי, רחב / מפוצל, קישור והסתכלות קדימה.",
+        "FET 76: מצב כל הכפתורים (ALL) קרוב יותר למקור; ערכי ההתחלה תואמים עכשיו ל-1176 ול-LA-2A המקוריים.",
+        "עיצוב חדש: כפתורי ה-EQP-1A מסודרים בשתי שורות כמו במכשיר, פסי שם נקיים ופאנל חדש למולטיבנד."
       ]
     },
     "LH Duck": {
