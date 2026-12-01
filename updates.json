@@ -208,17 +208,17 @@
       ]
     },
     "LH Core": {
-      "version": "2.71.0",
+      "version": "2.94.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.71.0/LH-Core-Setup-2.71.0.exe",
-      "sha256": "4c81a933a307cb23a83bd8c0efea0b4372c110b9ff093c70793e101fb26ca6b1",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.94.0/LH-Core-Setup-2.94.0.exe",
+      "sha256": "96411e7a073600b4e202bb2ef6a8c6d54ac68cd89a1ad95d6aa2c9fa3adfd2e9",
       "notes_en": [
-        "Meter numbers now hold the peak like Cubase - click a number to reset it",
-        "The meter bars stay live"
+        "Back to the big gold AMOUNT knob.",
+        "The spectrum dial and the history strip were removed - a smaller, cleaner window."
       ],
       "notes_he": [
-        "מספרי המדים מחזיקים את השיא כמו בקיובייס - לחיצה על המספר מאפסת",
-        "פסי המדים ממשיכים לזוז בזמן אמת"
+        "חזרנו לכפתור ה-AMOUNT הזהוב הגדול.",
+        "חוגת הספקטרום ופס ההיסטוריה הוסרו - חלון קטן ונקי יותר."
       ]
     },
     "LH De-Esser": {
@@ -252,15 +252,19 @@
       ]
     },
     "LH Limit": {
-      "version": "2.89.0",
+      "version": "2.94.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.89.0/LH-Limit-Setup-2.89.0.exe",
-      "sha256": "1e5681af65e2724479c1fc2b9248a53f0f9ca514499723f1d805634a35e3cbdf",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.94.0/LH-Limit-Setup-2.94.0.exe",
+      "sha256": "9d44f35a5f9cb3f9d6d71c2007f612fd1ee219b125d487817ba4b684d2579c63",
       "notes_en": [
-        "A lighter graph: the scope draws much faster, same look."
+        "The scope scrolls at half the speed by default (6 S) and remembers your 1 S / 3 S / 6 S choice.",
+        "The gain-reduction line is drawn smooth, no more pieces; no red while bypassed.",
+        "Lighter screen refresh."
       ],
       "notes_he": [
-        "גרף קל יותר: התצוגה מצוירת הרבה יותר מהר, באותו מראה."
+        "הסקופ זז בחצי מהירות כברירת מחדל (6 S) וזוכר את הבחירה שלך: 1 S / 3 S / 6 S.",
+        "קו הורדת העוצמה מצויר חלק, בלי חתיכות; בלי אדום כשהפלאגין עקוף.",
+        "רענון מסך קל יותר."
       ]
     },
     "LH Scorch": {
@@ -374,15 +378,17 @@
       ]
     },
     "LH Phase Align": {
-      "version": "2.71.0",
+      "version": "2.94.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.71.0/LH-Phase-Align-Setup-2.71.0.exe",
-      "sha256": "d039ec0b847f6ef34137245e64e26ec81da6ef503cd62188dc73898640dfe51c",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.94.0/LH-Phase-Align-Setup-2.94.0.exe",
+      "sha256": "08feb1c32a16f915043d16d6352d6ab6e32e1878f2e7b297e17e3cd5b86f9f45",
       "notes_en": [
-        "The readout numbers are calm and easy to read (4 updates a second)"
+        "The ALIGN ON button was removed - use your DAW's bypass instead.",
+        "Hover tooltip boxes removed."
       ],
       "notes_he": [
-        "מספרי התצוגה רגועים וקלים לקריאה (מתעדכנים 4 פעמים בשנייה)"
+        "כפתור ה-ALIGN ON הוסר - משתמשים בעקיפה (bypass) של התוכנה.",
+        "חלוניות ההסבר שקפצו מעל הכפתורים הוסרו."
       ]
     },
     "LH Remix Architect": {
@@ -477,22 +483,6 @@
       "notes_he": [
         "מסך נקי יותר: פילטר מתחת למים, ריוורב ודיליי כקנובים גדולים, ו-OTT.",
         "20 פריסטים, כולל לפסנתר ולווקאל."
-      ]
-    },
-    "LH Fusion": {
-      "version": "2.93.0",
-      "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.93.0/LH-Fusion-Setup-2.93.0.exe",
-      "sha256": "cd5c5a042861df7fde7d9b8001287293c21809f80f7a824728077d44862d3af5",
-      "notes_en": [
-        "DS 1 / DS 2 now have the full LH De-Esser PRO panel and engine: THRESHOLD, RANGE, SINGLE VOCAL / ALLROUND, WIDE / SPLIT, LINK and LOOKAHEAD.",
-        "FET 76: the ALL-buttons mode is closer to the hardware; the defaults now match the original 1176 and LA-2A.",
-        "New looks: the EQP-1A knobs follow the hardware's two rows, cleaner title strips, and a new multiband panel."
-      ],
-      "notes_he": [
-        "ל-DS 1 / DS 2 יש עכשיו את הפאנל והמנוע המלאים של LH De-Esser PRO: סף, טווח, שירה בודדת / כללי, רחב / מפוצל, קישור והסתכלות קדימה.",
-        "FET 76: מצב כל הכפתורים (ALL) קרוב יותר למקור; ערכי ההתחלה תואמים עכשיו ל-1176 ול-LA-2A המקוריים.",
-        "עיצוב חדש: כפתורי ה-EQP-1A מסודרים בשתי שורות כמו במכשיר, פסי שם נקיים ופאנל חדש למולטיבנד."
       ]
     },
     "LH Duck": {
