@@ -32,19 +32,15 @@
       ]
     },
     "LH Drummer": {
-      "version": "2.76.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.76.0/LH-Drummer-Setup-2.76.0.exe",
-      "sha256": "0ce0fccb5e9ffe7273f76adb6ad25619f114241ac11c949d6718bee28ecdcd42",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Drummer-Setup-2.96.0.exe",
+      "sha256": "ae3d53e5e6c2715ee194fbcdd10ce6aba8b6cb58df8d95a6794b48c8911f077c",
       "notes_en": [
-        "New FILLS browser: pick the exact fill you want from groups - tom fills, long builds, one bar, half a bar, pickups and electronic.",
-        "15 new tom fills and a four-bar kick-doubling build into the chorus.",
-        "A fill you picked stays when you press NEW LOOP; NEW FILL frees it."
+        "Removed the BYPASS button - use Cubase's bypass."
       ],
       "notes_he": [
-        "דפדפן מעברים חדש: בוחרים את המעבר המדויק מתוך קבוצות - מעברי טומים, בילדים ארוכים, תיבה אחת, חצי תיבה, פיקאפים ואלקטרוני.",
-        "15 מעברי טומים חדשים ובילד של הכפלת קיק בארבע תיבות אל הפזמון.",
-        "מעבר שבחרת נשאר גם כשלוחצים NEW LOOP; ‏NEW FILL משחרר אותו."
+        "כפתור העקיפה הוסר - משתמשים בעקיפה של Cubase."
       ]
     },
     "LH Sample Finder": {
@@ -76,71 +72,63 @@
       ]
     },
     "LH Cutter": {
-      "version": "2.71.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.71.0/LH-Cutter-Setup-2.71.0.exe",
-      "sha256": "7282d09424735b4e518aac41a963bed4e838c4ae2cebd3516eca35dee63f9fbf",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Cutter-Setup-2.96.0.exe",
+      "sha256": "232c4059727b28206253d852aad5ad7e384828a03db7605ec60e22a1f1795cf3",
       "notes_en": [
-        "Meter numbers now hold the peak like Cubase - click a number to reset it",
-        "The meter bars stay live"
+        "Removed the BYPASS button - use Cubase's bypass."
       ],
       "notes_he": [
-        "מספרי המדים מחזיקים את השיא כמו בקיובייס - לחיצה על המספר מאפסת",
-        "פסי המדים ממשיכים לזוז בזמן אמת"
+        "כפתור העקיפה הוסר - משתמשים בעקיפה של Cubase."
       ]
     },
     "LH Chop": {
-      "version": "2.71.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.71.0/LH-Cutter-Setup-2.71.0.exe",
-      "sha256": "7282d09424735b4e518aac41a963bed4e838c4ae2cebd3516eca35dee63f9fbf",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Cutter-Setup-2.96.0.exe",
+      "sha256": "232c4059727b28206253d852aad5ad7e384828a03db7605ec60e22a1f1795cf3",
       "notes_en": [
-        "Meter numbers now hold the peak like Cubase - click a number to reset it",
-        "The meter bars stay live"
+        "Removed the BYPASS button - use Cubase's bypass."
       ],
       "notes_he": [
-        "מספרי המדים מחזיקים את השיא כמו בקיובייס - לחיצה על המספר מאפסת",
-        "פסי המדים ממשיכים לזוז בזמן אמת"
+        "כפתור העקיפה הוסר - משתמשים בעקיפה של Cubase."
       ]
     },
     "LH Chord Finder": {
-      "version": "2.46.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.46.0/LH-Chord-Finder-Setup-2.46.0.exe",
-      "sha256": "3bd613dfb88a634e43b65ab025dccad76c75d6b49e5697a652b17194726066b0",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Chord-Finder-Setup-2.96.0.exe",
+      "sha256": "3ef58ac4124e005ab38eacb9d8f31b3d4fcceec555b67c0113d46f400e7f9ec4",
       "notes_en": [
-        "Updated chord engine (shared with LH Chord Studio)."
+        "Removed the BYPASS button - use Cubase's bypass."
       ],
       "notes_he": [
-        "מנוע האקורדים עודכן (משותף עם LH Chord Studio)."
+        "כפתור העקיפה הוסר - משתמשים בעקיפה של Cubase."
       ]
     },
     "LH Compressor": {
-      "version": "2.71.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.71.0/LH-Compressor-Setup-2.71.0.exe",
-      "sha256": "12355f4a745270c6cef27eb1d79684d7cae8b05fa1297d2a4177c343c3a3b9c8",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Compressor-Setup-2.96.0.exe",
+      "sha256": "e7a7dfdfc40006e91543a75d44a52c6077e859a925247493333851d1d179d157",
       "notes_en": [
-        "Meter numbers now hold the peak like Cubase - click a number to reset it",
-        "The meter bars stay live"
+        "Removed the BYPASS button - use Cubase's bypass."
       ],
       "notes_he": [
-        "מספרי המדים מחזיקים את השיא כמו בקיובייס - לחיצה על המספר מאפסת",
-        "פסי המדים ממשיכים לזוז בזמן אמת"
+        "כפתור העקיפה הוסר - משתמשים בעקיפה של Cubase."
       ]
     },
     "LH Tops": {
-      "version": "2.46.0",
-      "important": true,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.46.0/LH-Tops-Setup-2.46.0.exe",
-      "sha256": "15c93973b1bab3b7e53ea19c40615a2f415773096767a2e0fe9adac79faf652f",
+      "version": "2.96.0",
+      "important": false,
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Tops-Setup-2.96.0.exe",
+      "sha256": "c03548cf2a275c0eeb58552feaaf6c802b82fb2a7adcd92ab19e5e69966d8935",
       "notes_en": [
-        "Fix: no more playing twice. LH Tops plays only while its PLAY is on, in time with Cubase.",
-        "Dragging a loop to Cubase turns PLAY off."
+        "Removed the BYPASS button - use Cubase's bypass."
       ],
       "notes_he": [
-        "תיקון: כבר לא מנגן פעמיים. LH Tops מנגן רק כש-PLAY שלו דלוק, בזמן עם קיובייס.",
-        "גרירת לופ לקיובייס מכבה את PLAY."
+        "כפתור העקיפה הוסר - משתמשים בעקיפה של Cubase."
       ]
     },
     "LH Voice Pitch": {
@@ -196,15 +184,15 @@
       ]
     },
     "LH Clipper": {
-      "version": "2.82.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.82.0/LH-Clipper-Setup-2.82.0.exe",
-      "sha256": "cd8e0a5d7d86debc87f545219b0d868b2744cb78e22e8106a3cbd55df9a479e8",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Clipper-Setup-2.96.0.exe",
+      "sha256": "a028bd8d7130efe256810cf14cb1902dd0328a2d51a62246b76f8b9802394339",
       "notes_en": [
-        "Removed the pop-up explanation box over the graph"
+        "Removed the on/off button - use Cubase's bypass."
       ],
       "notes_he": [
-        "הוסרה חלונית ההסבר שקפצה מעל הגרף"
+        "כפתור ההפעלה/כיבוי הוסר - משתמשים בעקיפה של Cubase."
       ]
     },
     "LH Core": {
@@ -222,101 +210,89 @@
       ]
     },
     "LH De-Esser": {
-      "version": "2.88.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.88.0/LH-De-Esser-Setup-2.88.0.exe",
-      "sha256": "c48b7215c0de1429ea6d717fb98a71a495177335197dbfee6baf02c52490c3b1",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-De-Esser-Setup-2.96.0.exe",
+      "sha256": "77c2ac422c5281a22056a3a3edb5076f7281bcc80b9fd1c1c0701b5d0f918c44",
       "notes_en": [
-        "New PRO panel: big scrolling display with S / TS / SH marks and a draggable threshold line",
-        "A red heat strip shows only where the sibilance really is",
-        "New MODE, STEREO LINK, LOOKAHEAD and OVERSAMPLING controls"
+        "Removed the BYPASS button - use Cubase's bypass."
       ],
       "notes_he": [
-        "פאנל PRO חדש: תצוגה גדולה נגללת עם סימוני S / TS / SH וקו סף שאפשר לגרור",
-        "פס אדום מראה רק איפה שה-S באמת נמצאים",
-        "בקרות חדשות: MODE, STEREO LINK, LOOKAHEAD ו-OVERSAMPLING"
+        "כפתור העקיפה הוסר - משתמשים בעקיפה של Cubase."
       ]
     },
     "LH Lift": {
-      "version": "2.71.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.71.0/LH-Lift-Setup-2.71.0.exe",
-      "sha256": "8dea40e201ab288e9e63870f76395becd5bd583ecd03ffe19599c066a5eea5fc",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Lift-Setup-2.96.0.exe",
+      "sha256": "39628939cf5983c0742afecebdbfefb301d9d449ce53bf78e534875924355c9d",
       "notes_en": [
-        "Meter numbers now hold the peak like Cubase - click a number to reset it",
-        "The meter bars stay live"
+        "Removed the on/off button - use Cubase's bypass."
       ],
       "notes_he": [
-        "מספרי המדים מחזיקים את השיא כמו בקיובייס - לחיצה על המספר מאפסת",
-        "פסי המדים ממשיכים לזוז בזמן אמת"
+        "כפתור ההפעלה/כיבוי הוסר - משתמשים בעקיפה של Cubase."
       ]
     },
     "LH Limit": {
-      "version": "2.94.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.94.0/LH-Limit-Setup-2.94.0.exe",
-      "sha256": "9d44f35a5f9cb3f9d6d71c2007f612fd1ee219b125d487817ba4b684d2579c63",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Limit-Setup-2.96.0.exe",
+      "sha256": "2e1c544b4b74614abbaf95822d82d852790f77832a48dd32890ef49834f72003",
       "notes_en": [
-        "The scope scrolls at half the speed by default (6 S) and remembers your 1 S / 3 S / 6 S choice.",
-        "The gain-reduction line is drawn smooth, no more pieces; no red while bypassed.",
-        "Lighter screen refresh."
+        "Removed the on/off button - use Cubase's bypass."
       ],
       "notes_he": [
-        "הסקופ זז בחצי מהירות כברירת מחדל (6 S) וזוכר את הבחירה שלך: 1 S / 3 S / 6 S.",
-        "קו הורדת העוצמה מצויר חלק, בלי חתיכות; בלי אדום כשהפלאגין עקוף.",
-        "רענון מסך קל יותר."
+        "כפתור ההפעלה/כיבוי הוסר - משתמשים בעקיפה של Cubase."
       ]
     },
     "LH Scorch": {
-      "version": "2.82.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.82.0/LH-Scorch-Setup-2.82.0.exe",
-      "sha256": "27b0e4a2a12715ad03e8bed876a3a74b07c79294bc845390f8eda816e4c7ac01",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Scorch-Setup-2.96.0.exe",
+      "sha256": "9b8dcd7a5686f06ca0e9263b4aa7b8a422371395174202daf3a2b2124a4d6fda",
       "notes_en": [
-        "Removed the pop-up explanation box over the graph"
+        "Removed the BYPASS button - use Cubase's bypass."
       ],
       "notes_he": [
-        "הוסרה חלונית ההסבר שקפצה מעל הגרף"
+        "כפתור העקיפה הוסר - משתמשים בעקיפה של Cubase."
       ]
     },
     "LH Velvet": {
-      "version": "2.82.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.82.0/LH-Velvet-Setup-2.82.0.exe",
-      "sha256": "75b179bc0626d25284e193447bb85a6e8219f9ad544b45961995f0a51589ead1",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Velvet-Setup-2.96.0.exe",
+      "sha256": "530d5158605fede2dd38ea2afe9a3c7b919a8b5249ebe339ed313a2069c69305",
       "notes_en": [
-        "Removed the pop-up explanation box over the graph"
+        "Removed the BYPASS button - use Cubase's bypass."
       ],
       "notes_he": [
-        "הוסרה חלונית ההסבר שקפצה מעל הגרף"
+        "כפתור העקיפה הוסר - משתמשים בעקיפה של Cubase."
       ]
     },
     "LH Remix Rise": {
-      "version": "2.48.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.48.0/LH-Remix-Rise-Setup-2.48.0.exe",
-      "sha256": "0672bfac287d8d318ae95e9f54f016687905fd08629b160279ab2c122094f968",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Remix-Rise-Setup-2.96.0.exe",
+      "sha256": "2a88d41d7b23740849c7c1e7a89ec599bc04ff0134fcc702e1d1cdf2deea332d",
       "notes_en": [
-        "Back to its original neon design; AUTO RISE stays."
+        "Removed the BYPASS button - use Cubase's bypass."
       ],
       "notes_he": [
-        "חזרה לעיצוב הניאון המקורי; AUTO RISE נשאר."
+        "כפתור העקיפה הוסר - משתמשים בעקיפה של Cubase."
       ]
     },
     "LH Atmos": {
-      "version": "2.49.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.49.0/LH-Atmos-Setup-2.49.0.exe",
-      "sha256": "4f31ab6d6b69bbf39332537dc3ed19a903062d8e72a0e25c0af7fa7211d009fe",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Atmos-Setup-2.96.0.exe",
+      "sha256": "1d6e39704d2e31630a39c2dbc13e6962fdd9b585f9440c5d3429544b5aac7388",
       "notes_en": [
-        "First release: a small chord synth - write 4 or 8 chords and it plays them in time with your bars.",
-        "Warm pad, choir, strings, deep drone and a + sound (e-piano, air pad, water pad and more), with textures like rain and crowd.",
-        "Right-click a chord for the key's chords, RISE / FALL between bars, PLAY preview and DRAG TO MIDI."
+        "A new instance starts with every chord slot empty - click + to write a chord.",
+        "While Cubase plays, Atmos sounds only from the MIDI on its own track; the written chords are for PLAY preview and DRAG TO MIDI."
       ],
       "notes_he": [
-        "גרסה ראשונה: סינת' אקורדים קטן - כותבים 4 או 8 אקורדים והוא מנגן אותם בזמן עם התיבות.",
-        "פד חם, מקהלה, כינורות, דרון עמוק וסאונד + (פסנתר חשמלי, פד אוויר, פד מים ועוד), עם טקסטורות כמו גשם וקהל.",
-        "קליק ימני על אקורד לאקורדים של הסולם, עלייה / ירידה בין תיבות, האזנה ב-PLAY וגרירה למידי."
+        "פלאגין חדש נפתח עם כל משבצות האקורדים ריקות - לוחצים + כדי לכתוב אקורד.",
+        "כש-Cubase מנגן, Atmos מנגן רק את ה-MIDI שעל הערוץ שלו; האקורדים הכתובים הם להשמעה ב-PLAY ולגרירה ל-MIDI."
       ]
     },
     "LH Reverb": {
@@ -404,43 +380,39 @@
       ]
     },
     "LH Resonance": {
-      "version": "2.79.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.79.0/LH-Resonance-Setup-2.79.0.exe",
-      "sha256": "ddbf685521cc19c2999405a0897922396936937204d0fe323315f00a66a253cc",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Resonance-Setup-2.96.0.exe",
+      "sha256": "8d6993e5e4b51a8d73b10d68499e6d4e86e7313fd8af8f06926c551cb47fa266",
       "notes_en": [
-        "The dark design is back, with the Hebrew preset names."
+        "Removed the BYPASS button - use Cubase's bypass."
       ],
       "notes_he": [
-        "העיצוב הכהה חזר, עם שמות הפריסטים בעברית."
+        "כפתור העקיפה הוסר - משתמשים בעקיפה של Cubase."
       ]
     },
     "LH MotionBox": {
-      "version": "2.85.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.85.0/LH-MotionBox-Setup-2.85.0.exe",
-      "sha256": "78b7ecfeb1eb2894aa1b680b6462581d3d32011a4607958fbe06ee3e4fd6bc8c",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-MotionBox-Setup-2.96.0.exe",
+      "sha256": "0d7c6f543745155964b2a9d3699f1aebe77d7370ceaf26ba43b70bf42a75c83d",
       "notes_en": [
-        "Bigger graph in the classic shaper size, with all the page controls in one row.",
-        "New SCOPE: see the real waveform behind the curve - the input or the output (SCOPE IN | OUT)."
+        "Removed the BYPASS button - use Cubase's bypass."
       ],
       "notes_he": [
-        "גרף גדול יותר בגודל של שייפר קלאסי, וכל כפתורי העמוד בשורה אחת.",
-        "SCOPE חדש: רואים את צורת הגל האמיתית מאחורי העקומה - של הכניסה או של היציאה (SCOPE IN | OUT)."
+        "כפתור העקיפה הוסר - משתמשים בעקיפה של Cubase."
       ]
     },
     "LH 73": {
-      "version": "2.79.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.79.0/LH-73-Setup-2.79.0.exe",
-      "sha256": "3384261915578943e82e4b7689e19ffd9232c68aca0d6ef450c6edda7bffad67",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-73-Setup-2.96.0.exe",
+      "sha256": "162029660d791cd928688fba425413092e3488079372b8889906f1dafa7eb441",
       "notes_en": [
-        "AUTO GAIN now works instantly: turning the preamp up no longer makes it louder, you hear only the colour.",
-        "New sound engine, measured closer to the hardware: truer saturation where vocals really sit, accurate phase, faster recovery after hard hits."
+        "Removed the on/off button - use Cubase's bypass."
       ],
       "notes_he": [
-        "AUTO GAIN עובד עכשיו מיד: הגברת הפריאמפ כבר לא מעלה את הווליום, שומעים רק את הצבע.",
-        "מנוע סאונד חדש שנמדד קרוב יותר לחומרה: סטורציה מדויקת יותר באזור שבו שירה באמת נמצאת, פאזה מדויקת והתאוששות מהירה אחרי מכות חזקות."
+        "כפתור ההפעלה/כיבוי הוסר - משתמשים בעקיפה של Cubase."
       ]
     },
     "LH Chorus": {
@@ -456,33 +428,27 @@
       ]
     },
     "LH Throw": {
-      "version": "2.57.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.57.0/LH-Throw-Setup-2.57.0.exe",
-      "sha256": "900a1a6050fb1cb4f147ca278d74e932d38d067c4b269e88b9c994e250b815bd",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Throw-Setup-2.96.0.exe",
+      "sha256": "b527da9d6909a6f454eb22c9ac3b8467e025bdb3659a6f295d45a4f7b5c3a892",
       "notes_en": [
-        "SMART styles: 6 ready styles (Mizrahi Pop, Club Remix, Ballad, Tight & Dry, Dramatic, FX Remix) pick the right throw for each line - held notes, short gaps, section ends.",
-        "New FX throw types: a reverse swell into the word, Telephone, Stutter, Octave.",
-        "Save your own styles: My presets learn from the throws you set."
+        "Removed the BYPASS button - use Cubase's bypass."
       ],
       "notes_he": [
-        "סגנונות חכמים: 6 סגנונות מוכנים (מזרחי פופ, רמיקס מועדונים, בלדה, הדוק ויבש, דרמטי, רמיקס אפקטים) בוחרים את הזריקה המתאימה לכל שורה - תווים מוחזקים, הפסקות קצרות, סופי חלקים.",
-        "סוגי זריקות אפקט חדשים: ריברס שמתנפח לתוך המילה, טלפון, סטאטר, אוקטבה.",
-        "שמירת סגנונות משלכם: הפריסטים שלי לומדים מהזריקות שקבעתם."
+        "כפתור העקיפה הוסר - משתמשים בעקיפה של Cubase."
       ]
     },
     "LH Dive": {
-      "version": "2.90.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.90.0/LH-Dive-Setup-2.90.0.exe",
-      "sha256": "313bf6a49a1a34c53aba59c884f22d0728c5f1ad1ef87bf932f80ee6d9fcd8e8",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Dive-Setup-2.96.0.exe",
+      "sha256": "d30dff6346c82e3118e1d45401cd6985d7db242264e42eba4c35ea3406b4156f",
       "notes_en": [
-        "A cleaner screen: the underwater filter, REVERB and DELAY as big knobs, and OTT.",
-        "20 presets, including piano and vocal ones."
+        "Removed the BYPASS button - use Cubase's bypass."
       ],
       "notes_he": [
-        "מסך נקי יותר: פילטר מתחת למים, ריוורב ודיליי כקנובים גדולים, ו-OTT.",
-        "20 פריסטים, כולל לפסנתר ולווקאל."
+        "כפתור העקיפה הוסר - משתמשים בעקיפה של Cubase."
       ]
     },
     "LH Duck": {
@@ -498,19 +464,15 @@
       ]
     },
     "LH Eclipse": {
-      "version": "2.68.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.68.0/LH-Eclipse-Setup-2.68.0.exe",
-      "sha256": "9d21eb8823c314ad856dfa2ea87a65d51d37e9a1873be30287655c77105183bc",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Eclipse-Setup-2.96.0.exe",
+      "sha256": "210671191f4c2ea709b97c4695bf6af2910020a45e31195da6349fddda583b48",
       "notes_en": [
-        "First release: reverb and delay in one plugin.",
-        "5 reverbs (Hall, Plate, Room, Chamber, Space) and 5 delays (Digital, Tape, Analog, Pong, Multi).",
-        "DUCK lowers the effect while you sing or play."
+        "Removed the BYPASS button - use Cubase's bypass."
       ],
       "notes_he": [
-        "גרסה ראשונה: ריוורב ודיליי בפלאגין אחד.",
-        "5 ריוורבים (Hall, Plate, Room, Chamber, Space) ו-5 דיליים (Digital, Tape, Analog, Pong, Multi).",
-        "DUCK מנמיך את האפקט בזמן שרים או מנגנים."
+        "כפתור העקיפה הוסר - משתמשים בעקיפה של Cubase."
       ]
     },
     "LH Sweep": {
@@ -528,17 +490,15 @@
       ]
     },
     "LH Octa EQ": {
-      "version": "2.79.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.79.0/LH-Octa-EQ-Setup-2.79.0.exe",
-      "sha256": "e87b58a3662b43f436e9e0520afb5c90edc9fa8576b252f49a3c93ac9735407d",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Octa-EQ-Setup-2.96.0.exe",
+      "sha256": "abeb691bf466bf7ed23a1a8d1ecd8e7da7174755e40fa727f61fbaac9cbcdca5",
       "notes_en": [
-        "New AUTOMAT: listens to the track for about 6 seconds, recognises vocal / drums / bass and more, and sets the EQ for you.",
-        "It cuts mud and harsh resonances, adds presence and air, and is one UNDO step."
+        "Removed the on/off button - use Cubase's bypass."
       ],
       "notes_he": [
-        "חדש: AUTOMAT מאזין לערוץ כ-6 שניות, מזהה שירה, תופים, בס ועוד, ומכוון את ה-EQ לבד.",
-        "הוא מוריד בוץ ותהודות צורמות, מוסיף נוכחות ואוויר, והכול נבטל בלחיצת UNDO אחת."
+        "כפתור ההפעלה/כיבוי הוסר - משתמשים בעקיפה של Cubase."
       ]
     },
     "LH LFO": {
@@ -572,49 +532,43 @@
       ]
     },
     "LH Tesovev": {
-      "version": "2.71.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.71.0/LH-Tesovev-Setup-2.71.0.exe",
-      "sha256": "521f4777a522d27e2fbd8b1b23ddb6b70932c84288b12e13ed51102c1cef8076",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Tesovev-Setup-2.96.0.exe",
+      "sha256": "51932a401b8f34f538e78438ce0e376e79f0cda5c001e8b6f5097c2d972f5043",
       "notes_en": [
-        "Every hit sits exactly on the grid and the dragged audio is exactly LENGTH long",
-        "Drag MY TAKE (the build-up you played with the knob) or AUTO, plus a PLAY button",
-        "The RISE knob is gentle and live - turning it back stops the roll - and the top holds a little longer at the end"
+        "Removed the BYPASS button - use Cubase's bypass."
       ],
       "notes_he": [
-        "כל מכה יושבת בדיוק על הגריד והאודיו שגוררים באורך LENGTH בדיוק",
-        "גוררים את הביצוע שלי (הבילד-אפ שניגנת עם הכפתור) או אוטומטי, ויש כפתור PLAY",
-        "כפתור ה-RISE עדין ומגיב בזמן אמת - סיבוב אחורה עוצר את התופים - והשיא מחזיק קצת יותר בסוף"
+        "כפתור העקיפה הוסר - משתמשים בעקיפה של Cubase."
       ]
     },
     "LH Strip": {
-      "version": "2.71.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.71.0/LH-Strip-Setup-2.71.0.exe",
-      "sha256": "0bbd94ffc5ad3b177534bbb45ae123de87d6dbf5bf16616644d60a6f2dbe8689",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Strip-Setup-2.96.0.exe",
+      "sha256": "0f4af9e432f31817efd021e3894707b42acbd8c40d061488d7fb948b4a2df93f",
       "notes_en": [
-        "Meter numbers now hold the peak like Cubase - click a number to reset it",
-        "The meter bars stay live"
+        "Removed the BYPASS button - use Cubase's bypass."
       ],
       "notes_he": [
-        "מספרי המדים מחזיקים את השיא כמו בקיובייס - לחיצה על המספר מאפסת",
-        "פסי המדים ממשיכים לזוז בזמן אמת"
+        "כפתור העקיפה הוסר - משתמשים בעקיפה של Cubase."
       ]
     },
     "LH Filter": {
-      "version": "2.91.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.91.0/LH-Filter-Setup-2.91.0.exe",
-      "sha256": "e907f7aca181eb21a3f2b43f63f39b82a349262e0fd444f0dd7be52e4013ea4f",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Filter-Setup-2.96.0.exe",
+      "sha256": "7e8c6d99e689596b388f5f4660b0cf1417fb3290c710db44cdf2de06e7801698",
       "notes_en": [
-        "Up to 8 bands: 6 bells + low cut + high cut. It opens as before; double-click the graph to add a band.",
-        "The band's info card moves to the side away from the band you are working on.",
-        "Hebrew changes the words only - the layout stays exactly the same."
+        "Removed the BYPASS button - use Cubase's bypass.",
+        "Up to 8 bands: 6 bells + low cut + high cut (the high cut is band 8).",
+        "The band's info card moves to the side away from the band you are working on; Hebrew changes the words only."
       ],
       "notes_he": [
-        "עד 8 באנדים: 6 פעמונים + חיתוך נמוכים + חיתוך גבוהים. נפתח כמו קודם; דאבל-קליק על הגרף מוסיף באנד.",
-        "כרטיס המידע של הבאנד זז לצד הרחוק מהבאנד שאתה עובד עליו.",
-        "בעברית משתנות רק המילים - הסידור נשאר בדיוק אותו דבר."
+        "כפתור העקיפה הוסר - משתמשים בעקיפה של Cubase.",
+        "עד 8 בנדים: 6 פעמונים + חיתוך נמוכים + חיתוך גבוהים (חיתוך הגבוהים הוא בנד 8).",
+        "כרטיס המידע של הבנד זז לצד הרחוק מהבנד שעובדים עליו; בעברית מתחלפות רק המילים."
       ]
     },
     "LH Chord Sections": {
@@ -634,17 +588,29 @@
       ]
     },
     "LH Pump": {
-      "version": "2.90.0",
+      "version": "2.96.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.90.0/LH-Pump-Setup-2.90.0.exe",
-      "sha256": "d9b11d6c37958b4960e1464aae1e7aee819888b3ce2cbb0d45fb84fd4bca2b92",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Pump-Setup-2.96.0.exe",
+      "sha256": "460f26cc9dd36d54f8dd704d7e2d9a1e7a75e9e96ffc7889fd2c1d33172bdfb6",
       "notes_en": [
-        "First release: one knob pumps the volume to the song's tempo - a sidechain feel without a sidechain.",
-        "RATE and OFFSET to set the groove; 0 = untouched."
+        "Removed the BYPASS button - use Cubase's bypass."
       ],
       "notes_he": [
-        "גרסה ראשונה: קנוב אחד שמנשים את הווליום לפי הטמפו - תחושת סיידצ'יין בלי סיידצ'יין.",
-        "RATE ו-OFFSET לכיוון הגרוב; 0 = בלי שינוי."
+        "כפתור העקיפה הוסר - משתמשים בעקיפה של Cubase."
+      ]
+    },
+    "LH Pinpoint": {
+      "version": "2.96.0",
+      "important": false,
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Pinpoint-Setup-2.96.0.exe",
+      "sha256": "b439fc6ec211ca2829ca85f12c4b00a46deba525dc6948f2503fb970120fbdcd",
+      "notes_en": [
+        "First release: a targeted resonance EQ - press FIND, the held peaks show as dots, drag a dot down to make a cut band.",
+        "DELTA plays only what the bands take out; S on every band; select several bands and move them together."
+      ],
+      "notes_he": [
+        "גרסה ראשונה: EQ ממוקד לרזוננסים - לוחצים FIND, השיאים מופיעים כנקודות, גוררים נקודה למטה וזה הופך לבנד חיתוך.",
+        "DELTA משמיע רק את מה שהבנדים מורידים; S בכל בנד; אפשר לבחור כמה בנדים ולהזיז אותם ביחד."
       ]
     }
   },
