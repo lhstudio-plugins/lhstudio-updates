@@ -324,17 +324,19 @@
       ]
     },
     "LH Chord Studio": {
-      "version": "2.50.0",
+      "version": "2.97.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.50.0/LH-Chord-Studio-Setup-2.50.0.exe",
-      "sha256": "9d83f785b6bd941fa859d49545e848c44f4a2d3c5401d4d93532fcc51f0f7522",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.97.0/LH-Chord-Studio-Setup-2.97.0.exe",
+      "sha256": "266325405393922e05c11708350fefc01bfd24b71f035d99690c97bf570af174",
       "notes_en": [
-        "Four new sounds from LH Atmos: ATMOS PAD, ATMOS CHOIR, ATMOS STRINGS and ATMOS E-PIANO.",
-        "Saved projects keep their sound."
+        "Feeling words really shape the chords now: big banks for calm, happy, bouncy, sad, longing and romantic, Mizrahi sets of their own, and GIVE ME MORE never repeats a loop.",
+        "New playing STYLE list: happy, calm, bouncy, emotional, sad, romantic, dramatic, powerful - plus full 4-note chords (FULL CHORDS / POP / BALLAD / ROLL).",
+        "CHANGE CHORD shows each chord's job and a colour: green fits, orange possible, red far (Hijaz is green in Mizrahi). Unknown words are shown as NOT UNDERSTOOD."
       ],
       "notes_he": [
-        "ארבעה סאונדים חדשים מ-LH Atmos: פאד חם אטמוס, מקהלה אטמוס, כינורות אטמוס ופסנתר חשמלי אטמוס.",
-        "פרויקטים שמורים שומרים על הסאונד שלהם."
+        "מילות הרגש קובעות באמת את האקורדים: בנקים גדולים לרגוע, שמח, מקפיץ, עצוב, געגוע ורומנטי, בנקים מזרחיים משלהם, ו\"תן לי עוד\" לא חוזר על מהלך.",
+        "רשימת סגנון נגינה חדשה: שמח, רגוע, מקפיץ, מרגש, עצוב, רומנטי, דרמטי, עוצמתי - ועוד אקורדים מלאים של 4 צלילים (אקורד מלא / פופ מלא / בלדה מלאה / פריסה מלאה).",
+        "בהחלפת אקורד כל אקורד מראה את התפקיד שלו וצבע: ירוק מתאים, כתום אפשרי, אדום רחוק (חיג'אז ירוק במזרחית). מילה שלא הובנה מופיעה תחת \"לא הבנתי\"."
       ]
     },
     "LH Buss Compressor": {
