@@ -58,17 +58,19 @@
       ]
     },
     "LH Auto Phase": {
-      "version": "2.92.0",
+      "version": "2.98.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.92.0/LH-Auto-Phase-Setup-2.92.0.exe",
-      "sha256": "83497876daa379d76a0ae8e327a1aea4389f1f986ad82f21d053b66d69b61282",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.98.0/LH-Auto-Phase-Setup-2.98.0.exe",
+      "sha256": "2d1ada6cba5d3ba0b6b0667f3b160d72c624cf8b3b6a88a04d87b83e5195e28a",
       "notes_en": [
-        "The WAVE / TIME zoom column and DRAG AUDIO moved to the right side of the screen.",
-        "The waveform and the note timeline now start at the left edge."
+        "New dark look in the L.H Studio colours, same layout: kick in gold, bass in turquoise.",
+        "Your language (Hebrew / English) is remembered again after closing and reopening.",
+        "Wider, easier-to-read knob labels; the alignment panel no longer crowds the knobs."
       ],
       "notes_he": [
-        "עמודת הזום (WAVE / TIME) וגרירת האודיו עברו לצד ימין של המסך.",
-        "צורת הגל וציר התווים מתחילים עכשיו מהקצה השמאלי."
+        "עיצוב כהה חדש בצבעי L.H Studio, באותו סידור: הקיק בזהב והבס בטורקיז.",
+        "בחירת השפה (עברית / אנגלית) נשמרת שוב גם אחרי סגירה ופתיחה.",
+        "תוויות הכפתורים רחבות וקריאות יותר, ופאנל היישור כבר לא צפוף על הכפתורים."
       ]
     },
     "LH Cutter": {
@@ -356,17 +358,19 @@
       ]
     },
     "LH Phase Align": {
-      "version": "2.94.0",
+      "version": "2.98.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.94.0/LH-Phase-Align-Setup-2.94.0.exe",
-      "sha256": "08feb1c32a16f915043d16d6352d6ab6e32e1878f2e7b297e17e3cd5b86f9f45",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.98.0/LH-Phase-Align-Setup-2.98.0.exe",
+      "sha256": "ad4b176314a0a27ca5ca307d4d642bca22df709a5a131bdaf2465238c29446fc",
       "notes_en": [
-        "The ALIGN ON button was removed - use your DAW's bypass instead.",
-        "Hover tooltip boxes removed."
+        "New HIT view in two lanes: kick + bass with red / turquoise shading where they clash, and a SUM lane = what you really hear.",
+        "A CLASH / CORRECTED tag and a number show how much low end the alignment wins back.",
+        "LOW END / FULL moved into the top lane; the separate SUM button is gone."
       ],
       "notes_he": [
-        "כפתור ה-ALIGN ON הוסר - משתמשים בעקיפה (bypass) של התוכנה.",
-        "חלוניות ההסבר שקפצו מעל הכפתורים הוסרו."
+        "תצוגת HIT חדשה בשני מסלולים: קיק ובס עם הצללה אדומה / טורקיז איפה שהם מתנגשים, ומסלול SUM = מה שבאמת שומעים.",
+        "תגית CLASH / CORRECTED ומספר שמראים כמה בס היישור מחזיר.",
+        "LOW END / FULL עברו למסלול העליון, וכפתור ה-SUM הנפרד ירד."
       ]
     },
     "LH Remix Architect": {
