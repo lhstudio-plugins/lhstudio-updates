@@ -326,19 +326,19 @@
       ]
     },
     "LH Chord Studio": {
-      "version": "2.97.0",
+      "version": "2.99.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.97.0/LH-Chord-Studio-Setup-2.97.0.exe",
-      "sha256": "266325405393922e05c11708350fefc01bfd24b71f035d99690c97bf570af174",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.99.0/LH-Chord-Studio-Setup-2.99.0.exe",
+      "sha256": "15ea4f0f4d0daa1e09e91afad507a57025a10fb78cb9051a1075a04c25de87f4",
       "notes_en": [
-        "Feeling words really shape the chords now: big banks for calm, happy, bouncy, sad, longing and romantic, Mizrahi sets of their own, and GIVE ME MORE never repeats a loop.",
-        "New playing STYLE list: happy, calm, bouncy, emotional, sad, romantic, dramatic, powerful - plus full 4-note chords (FULL CHORDS / POP / BALLAD / ROLL).",
-        "CHANGE CHORD shows each chord's job and a colour: green fits, orange possible, red far (Hijaz is green in Mizrahi). Unknown words are shown as NOT UNDERSTOOD."
+        "New PIANIST group in the STYLE list: PIANO 4/4 and PIANO 6/8 accompaniment.",
+        "PIANO 4/4: bass on 1 and 3, the full 4-note chord on every beat.",
+        "PIANO 6/8: bass on 1, its fifth on 4, the chord on 2-3 and 5-6 (12/8 feel - keep Cubase in 4/4, slow tempo)."
       ],
       "notes_he": [
-        "מילות הרגש קובעות באמת את האקורדים: בנקים גדולים לרגוע, שמח, מקפיץ, עצוב, געגוע ורומנטי, בנקים מזרחיים משלהם, ו\"תן לי עוד\" לא חוזר על מהלך.",
-        "רשימת סגנון נגינה חדשה: שמח, רגוע, מקפיץ, מרגש, עצוב, רומנטי, דרמטי, עוצמתי - ועוד אקורדים מלאים של 4 צלילים (אקורד מלא / פופ מלא / בלדה מלאה / פריסה מלאה).",
-        "בהחלפת אקורד כל אקורד מראה את התפקיד שלו וצבע: ירוק מתאים, כתום אפשרי, אדום רחוק (חיג'אז ירוק במזרחית). מילה שלא הובנה מופיעה תחת \"לא הבנתי\"."
+        "קבוצה חדשה ברשימת הסגנונות: ליווי פסנתר - פסנתר 4/4 ופסנתר 6/8.",
+        "פסנתר 4/4: בס על 1 ועל 3, והאקורד המלא (4 צלילים) על כל רבע.",
+        "פסנתר 6/8: בס על 1, הקווינטה על 4, והאקורד על 2-3 ועל 5-6 (ב-Cubase משאירים 4/4, בטמפו איטי)."
       ]
     },
     "LH Buss Compressor": {
@@ -550,15 +550,19 @@
       ]
     },
     "LH Strip": {
-      "version": "2.96.0",
+      "version": "2.99.0",
       "important": false,
-      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.96.0/LH-Strip-Setup-2.96.0.exe",
-      "sha256": "0f4af9e432f31817efd021e3894707b42acbd8c40d061488d7fb948b4a2df93f",
+      "url": "https://github.com/lhstudio-plugins/lhstudio-updates/releases/download/v2.99.0/LH-Strip-Setup-2.99.0.exe",
+      "sha256": "a25fa11be38d6eb72c3e03330222d67191af638d79950d111e37eee1e481108e",
       "notes_en": [
-        "Removed the BYPASS button - use Cubase's bypass."
+        "Back to the dark blue / gold design, with the 76 module and drag-to-reorder kept.",
+        "76 and COMP re-tuned to behave much closer to the classic hardware.",
+        "AUTO GAIN rebuilt: it now matches the real loudness of the input instead of only adding volume."
       ],
       "notes_he": [
-        "כפתור העקיפה הוסר - משתמשים בעקיפה של Cubase."
+        "חזרה לעיצוב הכהה הכחול / זהב, עם מודול ה-76 וגרירה לשינוי הסדר.",
+        "ה-76 וה-COMP כוונו מחדש ומתנהגים הרבה יותר כמו החומרה הקלאסית.",
+        "AUTO GAIN נבנה מחדש: עכשיו הוא משווה לעוצמה האמיתית של הכניסה ולא רק מוסיף ווליום."
       ]
     },
     "LH Filter": {
